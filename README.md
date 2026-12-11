@@ -27,7 +27,7 @@
   - [Demonstrated authentication methods assigned to user identities such as MFA.](https://github.com/XantIAM/authentication)
  
 - <b>Virtual Machine Creation and Deployment</b>
-  - [Creating Resource Group, Deploying VM and RDP to VM in a Lab Environment.]
+  - [Creating Resource Group, Deploying VM and RDP to VM in a Lab Environment.](https://github.com/XantIAM/VM-Creation-and-Deployment-)
   
 <b>Okta Administration</b>
 - <b>Import Users from Entra ID to Okta Environment</b> 
